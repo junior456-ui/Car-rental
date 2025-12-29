@@ -1,0 +1,38 @@
+.slider-container {
+    width: 500px;
+    max-width: 100%;
+    overflow: hidden;
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.336);
+    box-shadow: 0 4px 10px rgba(0,0,0,.1);
+    padding: 20px;
+    margin: 20px auto; /* centrer le slider */
+}
+
+.slider-wrapper {
+    display: flex;
+    transition: transform 0.5s ease-in-out;
+}
+
+.slide {
+    min-width: 100%;
+    text-align: center;
+}
+
+.slide img {
+    width: 100px; /* mini logo */
+    height: auto;
+    margin-bottom: 5px;
+}
+
+.car-name {
+    font-size: 14px;
+    font-weight: bold;
+    color: #333;
+}
+
+/* Responsive */
+@media(max-width: 600px){
+    .slider-container { width: 90%; }
+    .slide img { width: 40px; }
+}

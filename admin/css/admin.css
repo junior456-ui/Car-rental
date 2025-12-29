@@ -1,0 +1,138 @@
+/* Reset basique */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+body {
+    height: 100vh;
+    background: linear-gradient(135deg, #005b96, #00a8ff);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Conteneur central */
+.auth-container {
+    width: 100%;
+    max-width: 400px;
+    margin: 20px;
+}
+
+/* Carte du formulaire */
+.auth-card {
+    background: #fff;
+    padding: 30px 25px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    text-align: center;
+    position: relative;
+    animation: fadeIn 0.8s ease;
+}
+
+/* Animation d’apparition */
+@keyframes fadeIn {
+    from {opacity: 0; transform: translateY(-20px);}
+    to {opacity: 1; transform: translateY(0);}
+}
+
+/* Titre */
+.auth-card h2 {
+    margin-bottom: 25px;
+    color: #005b96;
+}
+
+/* Groupes d’inputs */
+.input-group {
+    position: relative;
+    margin-bottom: 20px;
+}
+
+.input-group i {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    color: #005b96;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 12px 12px 12px 40px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    outline: none;
+    transition: 0.3s;
+}
+
+.input-group input:focus {
+    border-color: #00a8ff;
+    box-shadow: 0 0 8px rgba(0,168,255,0.3);
+}
+
+/* Boutons */
+.btn-action {
+    width: 100%;
+    padding: 12px;
+    background: #005b96;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-action:hover {
+    background: #003f68;
+}
+
+/* Lien de navigation */
+.auth-card p {
+    margin-top: 15px;
+    font-size: 14px;
+    color: #333;
+}
+
+.auth-card p a {
+    color: #00a8ff;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.auth-card p a:hover {
+    text-decoration: underline;
+}
+
+/* Responsive */
+@media screen and (max-width: 450px) {
+    .auth-card {
+        padding: 20px;
+    }
+
+    .input-group input {
+        padding-left: 35px;
+    }
+}
+
+.password-container {
+    position: relative;
+    width: 250px; /* largeur du champ */
+}
+
+.password-container input {
+    width: 100%;
+    padding: 10px 35px 10px 10px; /* espace pour le bouton */
+    font-size: 16px;
+}
+
+.password-container .toggle-password {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    font-size: 18px;
+    user-select: none; /* empêche la sélection du texte */
+}
